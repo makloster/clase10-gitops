@@ -6,7 +6,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/USUARIO/clase10-gitops.git
+    repoURL: https://github.com/makloster/clase10-gitops.git
     targetRevision: main
     path: k8s
   destination:
