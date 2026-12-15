@@ -18,6 +18,6 @@ spec:
     spec:
       containers:
         - name: web
-          image: nginx:1.30.8
+          image: nginx:1.30.8-alpine
           ports:
             - containerPort: 80
